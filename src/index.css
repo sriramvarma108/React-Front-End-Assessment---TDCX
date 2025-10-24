@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional global resets */
+body {
+  @apply bg-bodyBackground;
+  @apply font-primary;
+}
+
+ul {
+  list-style: disc;
+  padding-left: 16px;
+}
